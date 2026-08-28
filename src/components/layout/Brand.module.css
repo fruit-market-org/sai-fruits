@@ -1,0 +1,69 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex: none;
+}
+
+.mark {
+  width: var(--mark-size, 42px);
+  height: var(--mark-size, 42px);
+  border-radius: 50%;
+  transition: rotate var(--t-base) var(--ease-spring);
+}
+
+.brand:hover .mark {
+  rotate: -8deg;
+}
+
+.wordmark {
+  display: grid;
+  font-family: var(--font-display);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+}
+
+.top {
+  color: var(--green-800);
+  font-size: var(--word-top, 1.2rem);
+  font-weight: 700;
+}
+
+.bottom {
+  color: var(--green-600);
+  font-size: var(--word-bottom, 0.82rem);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+}
+
+/* --- Sizes ---------------------------------------------------------------- */
+
+.sm {
+  --mark-size: 42px;
+  --word-top: 1.2rem;
+  --word-bottom: 0.8rem;
+}
+
+.lg {
+  --mark-size: 62px;
+  --word-top: 1.75rem;
+  --word-bottom: 1.05rem;
+}
+
+/* --- Deep-band inversion --------------------------------------------------- */
+
+.deep .top {
+  color: #fff;
+}
+
+.deep .bottom {
+  color: var(--lime-500);
+}
+
+@media (max-width: 380px) {
+  .sm {
+    --mark-size: 36px;
+    --word-top: 1.05rem;
+    --word-bottom: 0.7rem;
+  }
+}

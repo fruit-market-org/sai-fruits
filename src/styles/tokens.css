@@ -1,0 +1,99 @@
+/**
+ * Design tokens for Sai Fruits.
+ *
+ * The palette is pulled straight off the brand mark: the forest and leaf
+ * greens of the roundel, the citrus orange of the fruit inside it, and a
+ * grape purple kept back for accents. Change a value here and the whole
+ * site follows.
+ */
+:root {
+  /* --- Brand greens --- */
+  --green-900: #0d2d1a;
+  --green-800: #133f25;
+  --green-700: #1a5c32;
+  --green-600: #24803f;
+  --green-500: #349a52;
+  --green-400: #58b06f;
+
+  /* --- Fruit accents --- */
+  --lime-500: #7cc24a;
+  --lime-200: #d3e9ba;
+  --orange-600: #d9691a;
+  --orange-500: #ef8a2e;
+  --orange-200: #fbdcb8;
+  --yellow-400: #f6c344;
+  --berry-600: #7c3f97;
+  --red-500: #d8443a;
+
+  /* --- Surfaces --- */
+  --paper: #fbfdf8;
+  --paper-alt: #f1f7ea;
+  --paper-warm: #fdf6ec;
+  --card: #ffffff;
+  --deep: var(--green-900);
+  --deep-raised: #164127;
+
+  /* --- Ink --- */
+  --ink: #15251b;
+  --ink-muted: #4a5b4f;
+  --ink-faint: #7c8d81;
+  --on-deep: #edf5e8;
+  --on-deep-muted: #a8c4ad;
+
+  /* --- Lines --- */
+  --line: #e3ecd9;
+  --line-strong: #cfe0c2;
+  --line-deep: rgba(255, 255, 255, 0.16);
+
+  /* --- Elevation --- */
+  --shadow-sm: 0 2px 10px rgba(13, 45, 26, 0.06);
+  --shadow-md: 0 14px 34px rgba(13, 45, 26, 0.1);
+  --shadow-lg: 0 28px 64px rgba(13, 45, 26, 0.16);
+
+  /* --- Radii. The arch is the signature shape: a domed top on a flat base. */
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --r-xl: 40px;
+  --r-pill: 999px;
+  --r-arch: 999px 999px var(--r-lg) var(--r-lg);
+
+  /* --- Layout --- */
+  --container: 1200px;
+  --container-narrow: 860px;
+  --gutter: 24px;
+  --section-y: clamp(56px, 8vw, 120px);
+
+  /* --- Type --- */
+  --font-display: var(--font-display-face), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-body-face), system-ui, -apple-system, sans-serif;
+
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 0.25vw + 1rem, 1.1875rem);
+  --text-xl: clamp(1.1875rem, 0.5vw + 1.05rem, 1.4rem);
+  --display-xs: clamp(1.35rem, 1.2vw + 1.05rem, 1.75rem);
+  --display-sm: clamp(1.65rem, 2.2vw + 1.05rem, 2.4rem);
+  --display-md: clamp(2rem, 3.4vw + 1rem, 3.25rem);
+  --display-lg: clamp(2.5rem, 5.2vw + 0.9rem, 4.5rem);
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.64, 1);
+  --t-fast: 160ms;
+  --t-base: 280ms;
+  --t-reveal: 720ms;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --gutter: 18px;
+  }
+}
+
+@media (min-width: 1400px) {
+  :root {
+    --gutter: 40px;
+  }
+}

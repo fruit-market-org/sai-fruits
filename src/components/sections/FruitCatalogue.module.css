@@ -1,0 +1,22 @@
+.section {
+  background: var(--paper);
+}
+
+.alt {
+  background: var(--paper-alt);
+  border-block: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(272px, 100%), 1fr));
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+.grid > * {
+  display: flex;
+}
+
+.grid > * > * {
+  flex: 1;
+}

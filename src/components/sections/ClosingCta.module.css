@@ -1,0 +1,118 @@
+.section {
+  background: var(--paper);
+}
+
+.panel {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: clamp(28px, 4vw, 56px);
+  padding: clamp(28px, 4.5vw, 64px);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(ellipse 70% 90% at 100% 0%, rgba(124, 194, 74, 0.2), transparent 70%),
+    var(--paper-warm);
+  overflow: hidden;
+}
+
+/* A citrus wedge in the corner, drawn with radii alone. */
+.panel::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -80px;
+  bottom: -80px;
+  width: 240px;
+  height: 240px;
+  border-radius: 0 100% 0 100%;
+  background: rgba(239, 138, 46, 0.14);
+  rotate: -12deg;
+  pointer-events: none;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-bottom: 1rem;
+  color: var(--green-600);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.leaf {
+  width: 12px;
+  height: 12px;
+  flex: none;
+  background: var(--lime-500);
+  border-radius: 0 100% 0 100%;
+  rotate: -12deg;
+}
+
+.heading {
+  font-size: var(--display-md);
+  max-width: 15ch;
+}
+
+.body {
+  margin-top: 1rem;
+  color: var(--ink-muted);
+  font-size: var(--text-lg);
+  max-width: 46ch;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: clamp(24px, 3vw, 32px);
+}
+
+/* --- Details card ----------------------------------------------------------- */
+
+.card {
+  display: grid;
+  gap: 1.15rem;
+  align-content: center;
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.row {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.label {
+  color: var(--ink-faint);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.value {
+  margin: 0;
+  color: var(--green-800);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.line {
+  display: block;
+}
+
+@media (min-width: 900px) {
+  .panel {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    align-items: center;
+  }
+}

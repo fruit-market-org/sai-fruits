@@ -1,0 +1,86 @@
+.section {
+  background: var(--paper);
+}
+
+.panel {
+  display: grid;
+  gap: clamp(28px, 4vw, 56px);
+  padding: clamp(26px, 4vw, 52px);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--r-xl);
+  background: var(--paper-warm);
+}
+
+.eyebrow {
+  color: var(--orange-600);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.heading {
+  margin-top: 0.75rem;
+  font-size: var(--display-sm);
+}
+
+.body {
+  margin-top: 0.9rem;
+  color: var(--ink-muted);
+  font-size: var(--text-lg);
+  max-width: 52ch;
+}
+
+.action {
+  margin-top: clamp(22px, 3vw, 30px);
+}
+
+/* --- Legend ------------------------------------------------------------------ */
+
+.legend {
+  align-self: center;
+  padding: clamp(20px, 2.6vw, 28px);
+  border-radius: var(--r-lg);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.legendTitle {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.legendList {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.legendItem {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.7rem;
+  align-items: start;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.legendItem::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  margin-top: 0.44em;
+  border-radius: 0 100% 0 100%;
+  background: var(--lime-500);
+  rotate: -12deg;
+}
+
+@media (min-width: 900px) {
+  .panel {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}

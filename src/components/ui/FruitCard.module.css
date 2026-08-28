@@ -1,0 +1,116 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 10px 10px 4px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color var(--t-base) var(--ease-out),
+    box-shadow var(--t-base) var(--ease-out),
+    translate var(--t-base) var(--ease-out);
+}
+
+.card:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
+  translate: 0 -4px;
+}
+
+/* --- Photograph ------------------------------------------------------------ */
+
+.frame {
+  position: relative;
+  overflow: hidden;
+  background: var(--paper-alt);
+}
+
+.arch .frame {
+  aspect-ratio: 4 / 5;
+  border-radius: 999px 999px var(--r-md) var(--r-md);
+}
+
+.round .frame {
+  aspect-ratio: 1;
+  border-radius: var(--r-lg);
+}
+
+.image {
+  object-fit: cover;
+  transition: scale var(--t-base) var(--ease-out);
+}
+
+.card:hover .image {
+  scale: 1.04;
+}
+
+/* The season sits on the photo, on a frosted plate. */
+.season {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  padding: 0.45rem 0.8rem;
+  border-radius: var(--r-pill);
+  background: rgba(13, 45, 26, 0.72);
+  backdrop-filter: blur(8px);
+  color: var(--on-deep);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* --- Copy ------------------------------------------------------------------ */
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: clamp(16px, 2vw, 22px) clamp(8px, 1.2vw, 14px) clamp(14px, 1.8vw, 20px);
+}
+
+.name {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: var(--display-xs);
+}
+
+.localName {
+  color: var(--orange-600);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.note {
+  margin-top: 0.6rem;
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.varieties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 1.1rem;
+}
+
+.variety {
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  background: var(--paper-alt);
+  color: var(--green-700);
+  font-size: 0.75rem;
+  font-weight: 600;
+}

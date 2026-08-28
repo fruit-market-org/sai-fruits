@@ -1,0 +1,77 @@
+.section {
+  background: var(--paper-alt);
+  border-block: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(258px, 100%), 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+
+.item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2.6vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card);
+  overflow: hidden;
+  transition:
+    border-color var(--t-base) var(--ease-out),
+    box-shadow var(--t-base) var(--ease-out);
+}
+
+/* A leaf that grows out of the corner on hover. */
+.item::after {
+  content: "";
+  position: absolute;
+  right: -46px;
+  bottom: -46px;
+  width: 108px;
+  height: 108px;
+  border-radius: 0 100% 0 100%;
+  background: var(--lime-200);
+  opacity: 0;
+  rotate: -12deg;
+  transition:
+    opacity var(--t-base) var(--ease-out),
+    translate var(--t-base) var(--ease-out);
+}
+
+.item:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.item:hover::after {
+  opacity: 0.55;
+  translate: -10px -10px;
+}
+
+.number {
+  position: relative;
+  z-index: 1;
+  color: var(--lime-500);
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.title {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.9rem;
+  font-size: 1.25rem;
+}
+
+.body {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.7rem;
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}

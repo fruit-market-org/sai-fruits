@@ -1,0 +1,121 @@
+.button {
+  --button-bg: var(--green-700);
+  --button-fg: #fff;
+  --button-border: transparent;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55em;
+  border: 1.5px solid var(--button-border);
+  border-radius: var(--r-pill);
+  background: var(--button-bg);
+  color: var(--button-fg);
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  transition:
+    background var(--t-fast) var(--ease-out),
+    color var(--t-fast) var(--ease-out),
+    border-color var(--t-fast) var(--ease-out),
+    translate var(--t-fast) var(--ease-out),
+    box-shadow var(--t-fast) var(--ease-out);
+}
+
+.button:hover {
+  translate: 0 -2px;
+}
+
+.button:active {
+  translate: 0 0;
+}
+
+/* --- Variants ------------------------------------------------------------- */
+
+.primary {
+  --button-bg: var(--green-700);
+  box-shadow: var(--shadow-sm);
+}
+
+.primary:hover {
+  --button-bg: var(--green-800);
+  box-shadow: var(--shadow-md);
+}
+
+.whatsapp {
+  --button-bg: #1fa855;
+  box-shadow: var(--shadow-sm);
+}
+
+.whatsapp:hover {
+  --button-bg: #17904a;
+  box-shadow: var(--shadow-md);
+}
+
+.outline {
+  --button-bg: transparent;
+  --button-fg: var(--green-800);
+  --button-border: var(--line-strong);
+}
+
+.outline:hover {
+  --button-bg: var(--paper-alt);
+  --button-fg: var(--green-900);
+  --button-border: var(--green-500);
+}
+
+.ghost {
+  --button-bg: transparent;
+  --button-fg: var(--ink);
+  --button-border: transparent;
+  padding-inline: 0.4em;
+}
+
+.ghost:hover {
+  --button-fg: var(--green-700);
+}
+
+.onDeep {
+  --button-bg: transparent;
+  --button-fg: var(--on-deep);
+  --button-border: var(--line-deep);
+}
+
+.onDeep:hover {
+  --button-bg: rgba(255, 255, 255, 0.1);
+  --button-fg: #fff;
+  --button-border: rgba(255, 255, 255, 0.36);
+}
+
+/* --- Sizes ---------------------------------------------------------------- */
+
+.sm {
+  padding: 0.55rem 1.05rem;
+  font-size: 0.875rem;
+}
+
+.md {
+  padding: 0.75rem 1.4rem;
+  font-size: 0.9375rem;
+}
+
+.lg {
+  padding: 0.95rem 1.75rem;
+  font-size: 1rem;
+}
+
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+}
+
+@media (max-width: 420px) {
+  .lg {
+    padding: 0.85rem 1.35rem;
+    font-size: 0.9375rem;
+  }
+}

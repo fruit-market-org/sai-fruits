@@ -1,0 +1,24 @@
+.section {
+  background: var(--paper);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(268px, 100%), 1fr));
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+.grid > * {
+  display: flex;
+}
+
+.grid > * > * {
+  flex: 1;
+}
+
+/* Nudge the middle column down so the row reads as a set rather than a table. */
+@media (min-width: 1024px) {
+  .grid > *:nth-child(3n + 2) {
+    translate: 0 22px;
+  }
+}
